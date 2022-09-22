@@ -6,23 +6,23 @@ This document serves as a brief tutorial on how to backup sequence data in the T
 ## To access Mnemosyne
 For those with accounts on `mnemosyne`, feel free to access the server as you typically would at `<USER>@mnemosyne.tobolab.org` (thank you Mykle for setting up the ddns on this so we don't have to keep track of the IP address!). 
 
-For those without an account and who do not need an account on `mnemosyne`, you can use the general login for backing up data with `tobo-backup@mnemosyne.tobolab.org`. The account password is one of the lab default ones - which will be posted on the lab whiteboard, or email a lab admin. Currently, this account is set by default to login at `/data/mnemosyne_backup/`. This user is also set to display the current directory in teal.
+For those without an account and who do not need an account on `mnemosyne`, you can use the general login for backing up data with `tobo-backup@mnemosyne.tobolab.org`. The account password is one of the lab default ones - which will be posted on the lab whiteboard, or you can email a lab admin. Currently, this account is set by default to login at `/data/mnemosyne_backup/`. This user is also set to display the current directory in teal.
 
 ![image](https://user-images.githubusercontent.com/35745523/191841769-21c5b834-6618-48f5-9b9d-5f87e69e8e0a.png)
 
-Please contact Evan, Emily, or Mykle for server access if you need an account for analysis, after which you can use your own account for data backups.
+Please contact Evan, Emily, or Mykle for server access if you need an account for analyses, after which you can use your own account for data backups.
 
 ***
 
 ## Accessing the Synology 
-If you already have an account, login through a browser at `<current IP address>:5001` (contact admin for current IP or check the slack channel. Just go ahead and paste that info directly into a browser to get the login prompt. The general lab account is `ToBoLab`, with the same password as `tobo-backup` on `mnemosyne.
+If you already have an account, login through a browser at `<current IP address>:5001` (contact admin for current IP or check the slack channel. Just go paste that info directly into a browser to get the login prompt. The general lab account is `ToBoLab`, with the same password as `tobo-backup` on `mnemosyne`.
 
 ![image](https://user-images.githubusercontent.com/35745523/191851990-3670a3f4-d452-4cf6-8eb1-53b3b539c7fd.png)
 
 ***
 
 ## Backing up data
-The main task required here is uploading your data to `/data/mnemosyne_backup/<USER>`. Once your data are uploaded there, it will be synced with a redundant copy being stored on `ToBo-15TB` (syncs every 4 hours). The upload process can be done in a variety of ways, below are a few suggestions
+The main task required here is uploading your data to `/data/mnemosyne_backup/<USER>`. Once your data are uploaded there, it will be synced with a redundant copy being stored on `ToBo-15TB` (syncs every 4 hours). The upload process can be done in a variety of ways, below are a few suggestions:
 
 ### [`scp`](https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/)
 If the files are stored on your personal computer, this can be a straightforward way to transfer a directory to `mnemosyne`. From a terminal on your local machine (for a directory):    
@@ -54,13 +54,13 @@ Navigate to the desired files you wish to transfer over, then use the `get` comm
 
 ### GUI-based options
 
-There are plentiful options to do this all in a GUI for both Windows, Linux, and MacOS. I would personally recommend [WinSCP](https://winscp.net/eng/index.php) for Windows and [Cyberduck](https://cyberduck.io/) for Windows and MacOS. Transfer speeds can be much slower since both by default operate by downloading the files to your local system, then uploading them to the destination. Since upload speeds can be abysmally slow, this might not be the best for large transfers but can be extremely handy for small files. These platforms are also great in that they allow you to drag and drop files to and from your laptop/desktop and the servers. Let us know if you need any help configuring these types of resources.
+There are plentiful options to do this all in a GUI for both Windows, Linux, and MacOS. I would personally recommend [WinSCP](https://winscp.net/eng/index.php) for Windows and [Cyberduck](https://cyberduck.io/) for Windows and MacOS. Transfer speeds can be much slower since both by default operate by downloading the files to your local system, then uploading them to the destination. Since upload speeds can be abysmally slow, this might not be the best for large transfers but can be extremely handy for small files. These platforms are also great in that they allow you to drag and drop files to and from your laptop/desktop and the servers. Let us know if you need help configuring these types of resources.
 
 ![image](https://user-images.githubusercontent.com/35745523/191851483-14394ec4-b3c9-4607-b060-af4bfacfb43a.png)
 
 
 ## Accessing backed-up data
-Feel free to pull data from your backup from either location - whatever is more convenient for you. The main advantage of communicating with the server is data transfer speeds are faster. The advantage of using the Synology interface is a GUI explorer in a browser. You can also use WinSCP/Cyberduck to pull a copy of the data from it's backed-up location to the system you wish to analyze it on. 
+Feel free to pull data from your backup from either location - whatever is more convenient for you. The main advantage of communicating with the server is data transfer speeds are faster. The advantage of using the Synology interface is a GUI explorer in a browser. You can also use WinSCP/Cyberduck to pull a copy of the data from its backed-up location to the system you wish to analyze it on. 
 
 ![image](https://user-images.githubusercontent.com/35745523/191851910-0b34d3f3-75fc-4d01-ac1f-aa2042a670f6.png)
 
