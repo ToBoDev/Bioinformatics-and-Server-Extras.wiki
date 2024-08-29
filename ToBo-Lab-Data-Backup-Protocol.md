@@ -15,7 +15,7 @@ Please contact Evan, Emily, or Mykle for server access if you need an account fo
 ***
 
 ## Accessing the Synology 
-If you already have a Synology account, login through a browser at `<current IP address>:5001` (contact admin for current IP or check the slack channel). You can paste this address directly into a browser to get the login prompt. The general lab account is `ToBoLab`, with the same password as `tobo-backup` on `mnemosyne`. 
+If you already have a Synology account, login through a browser at `storage.tobolab.org:5001` (contact admin for current IP or check the slack channel). You can paste this address directly into a browser to get the login prompt. The general lab account is `ToBoLab`, with the same password as `tobo-backup` on `mnemosyne`. 
 
 ![image](https://user-images.githubusercontent.com/35745523/191851990-3670a3f4-d452-4cf6-8eb1-53b3b539c7fd.png)
 
